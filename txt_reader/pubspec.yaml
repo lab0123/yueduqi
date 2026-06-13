@@ -1,0 +1,47 @@
+name: txt_reader
+description: TXT文件阅读器，支持离线语音朗读、多种阅读模式、背景色切换
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI组件
+  cupertino_icons: ^1.0.8
+
+  # TTS语音合成（离线）
+  flutter_tts: ^4.0.2
+
+  # 文件选择（扫描TXT文件）
+  file_picker: ^8.1.2
+
+  # 文件系统路径
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # 权限管理
+  permission_handler: ^11.3.1
+
+  # 状态管理
+  provider: ^6.1.2
+
+  # 本地持久化
+  shared_preferences: ^2.3.2
+
+  # 字符编码（支持GBK中文TXT）
+  charset_converter: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
