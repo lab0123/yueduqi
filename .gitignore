@@ -1,0 +1,32 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.build/
+dart_drive.log
+flutter_export_environment.sh
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/keystore.jks
+*.apk
+*.apk.*
+
+# iOS
+ios/Podfile.lock
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.pbxproj
+
+# IntelliJ
+*.iml
+.idea/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
